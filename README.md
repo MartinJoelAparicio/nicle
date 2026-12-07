@@ -56,6 +56,22 @@ A continuación se muestran algunas capturas del funcionamiento de Nicle.
 
 ![Nicle explorando la raíz del sistema](recursos/nicle_root.png)
 
+## Ejecución
+
+Nicle está desarrollado en Python y está orientado a sistemas GNU/Linux.
+
+Para iniciar el programa, abrí una terminal dentro del directorio del proyecto y ejecutá:
+
+```bash
+python3 nicle.py
+```
+
+## Contribuciones y mejoras
+
+Si encontrás un error o tenés una propuesta para mejorar Nicle, podés abrir un Issue en el repositorio de GitHub.
+
+Las modificaciones pueden desarrollarse en ramas independientes y posteriormente integrarse mediante Pull Requests.
+
 ## Autor
 
 Martin Joel Aparicio
